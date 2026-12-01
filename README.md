@@ -14,7 +14,8 @@ move for move. Python 3.13 standard library only; it talks to the
 env at `MAKEFUN_ENV_URL` and makes no model calls.
 
 Local practice trials (kit env + scorer): trial-2 Elo 1152,
-trial-3 Elo 1062. Move generation cross-checked against an
+trial-3 Elo 1062, trial-4 (this exact entry) Elo 1094; mean Elo 1103.
+Move generation cross-checked against an
 independent reference implementation (0 mismatches in 5000 random
 positions; perft 7/49/302/1469/7361/36768 from the start).
 
